@@ -1,0 +1,16 @@
+body{
+    background-color:rgb(196, 11, 11);
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+a:hover{
+    color:blueviolet;
+}
+ul li:nth-child(3){
+    color:blueviolet;
+    font-weight:bold;
+    text-decoration:underline;
+}
+div:not(.class1){
+    color:tomato;
+    font-size:40px;
+}
